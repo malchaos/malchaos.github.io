@@ -14,9 +14,9 @@ timezone:
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Low Level Hacking # the main title
+title: 'Low Level Hacking' # the main title
 
-tagline: Vulnerability Research, Binary Exploitation & Reverse Engineering # it will display as the subtitle
+tagline: 'Vulnerability Research, Binary Exploitation & Reverse Engineering' # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Just another security research blog.
@@ -99,7 +99,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar:/assets/img/avatar.jpeg
+#avatar:'/assets/img/avatar.jpeg'
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
