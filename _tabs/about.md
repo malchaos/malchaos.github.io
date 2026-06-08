@@ -4,5 +4,6 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+Welcome. I am a security researcher focusing on low-level hacking including reverse engineering, vulnerability analysis and binary exploitation. 
+
+This blog serves as a repo for my technical write-ups, custom tooling, and exploit development deep-dives.
